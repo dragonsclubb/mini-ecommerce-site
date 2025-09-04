@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DragonsClubb Entertainment</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0;background: linear-gradient(135deg, #f0f0f0, #171616); }
+        header { background: #333; color: #fff; padding: 1rem; text-align: center; }
+        nav { background: #444; padding: 0.5rem; text-align: center; }
+        nav a { color: #fff; margin: 0 1rem; text-decoration: none; }
+        .products { display: flex; flex-wrap: wrap; justify-content: center; margin: 2rem 0; }
+        .product { background: #f9f9f9; border: 1px solid #ddd; border-radius: 5px; margin: 1rem; padding: 1rem; width: 220px; text-align: center; }
+        .product img { width: 100%; height: 150px; object-fit: cover; }
+        .product h3 { margin: 0.5rem 0; }
+        .product p { color: #555; }
+        .product button { background: #333; color: #fff; border: none; padding: 0.5rem 1rem; border-radius: 3px; cursor: pointer; }
+        footer { background: #333; color: #fff; text-align: center; padding: 1rem; margin-top: 2rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 class="type-blink">DragonsClubb Entertainment</h1>
+        <style>
+            .type-blink {
+            overflow: hidden;
+            white-space: nowrap;
+            border-right: .15em solid #fff;
+            animation: typing 2.5s steps(30, end), blink-caret .75s step-end infinite;
+            background: linear-gradient(90deg, #e0e0e0, #b3c6ff, #f80525);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            color: transparent;
+            }
+            @keyframes typing {
+            from { width: 0 }
+            to { width: 100% }
+            }
+            @keyframes blink-caret {
+            from, to { border-color: transparent }
+            50% { border-color: #fff }
+            }
+        </style>
+        <p>Grab Your Tickets Here/For The Next Big Event!</p>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="shop.html">Shop</a>
+        <a href="cart.html">Cart</a>
+    </nav>
+    <section class="products">
+        <div class="product">
+            <img src="img.jpg" alt="regulars">
+            <h3>Ticket 1</h3>
+            <p><i>Regular Admission</i></p>
+            <p>$29.99</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="img.jpg" alt="vvip">
+            <h3>Ticket 2</h3>
+            <p><i>vip</i></p>
+            <p>$89.99</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="img.jpg" alt="vip">
+            <h3>Ticket 3</h3>
+            <p><i>VVIP</i></p>
+            <p>$99.99</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="img.jpg" alt="parking slot">
+            <h3>Ticket 4</h3>
+            <p><i>Parking Slot</i></p>
+            <p>$10.99</p>
+            <button>Add to Cart</button>
+        </div>
+    </section>
+    <footer>
+        &copy; 2024 DragonsClubb Entertainment. All rights reserved.
+    </footer>
+</body>
+</html>
